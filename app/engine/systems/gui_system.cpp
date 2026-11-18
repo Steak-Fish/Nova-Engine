@@ -115,6 +115,16 @@ void GUI_System::update(double /*deltaTime*/) {
         //         I've got another one... she is "my queen" (Still miss Emmy <3)
         //         She's lowkey a lot younger than me...
         //         I'm running low on options and capacity honestly.
+        // Edit 7: Turns out running low on options meant I found one that works for me...
+        //         Yep, I did it. I got the girl and I love her but it's a change I wasn't expecting
+        //         We've met each other's parents and we're both so close and happy together
+        //         I'll keep these edits but idk what to do with NEX
+        // Edit 8: "I found one that works for me..." The other end of that ellipsis was "for now"
+        //         I ended things recently, I miss her and I really enjoyed what we had.
+        //         I truly loved her, I didn't make our love depend on anything.
+        //         I fought hard to love her even when it hurt until I decided things needed to end.
+        //         I really want her back but I know that's only going to hurt us more right now.
+        //         I wish she would stop hurting me.
 
         // The variable naming is so cursed, but I'm not changing it
         // This is lowkey some of the best code I've written
