@@ -118,7 +118,7 @@ private:
     void createInstance();
     void setupDebugMessenger();
     void createSurface(Window& window);
-    void pickPhysicalDevice(EngineConfig engineConfig);
+    void pickPhysicalDevice();
     void createLogicalDevice();
     void createCommandPool();
 

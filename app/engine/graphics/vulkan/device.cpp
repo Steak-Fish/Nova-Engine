@@ -63,7 +63,7 @@ Device::Device(Window& window, EngineConfig c) {
     createInstance();
     setupDebugMessenger();
     createSurface(window);
-    pickPhysicalDevice(c);
+    pickPhysicalDevice();
     createLogicalDevice();
     createCommandPool();
 }
@@ -122,7 +122,7 @@ void Device::createInstance() {
     hasGflwRequiredInstanceExtensions();
 }
 
-void Device::pickPhysicalDevice(EngineConfig c) {
+void Device::pickPhysicalDevice() {
     uint32_t deviceCount = 0;
     vkEnumeratePhysicalDevices(instance, &deviceCount, nullptr);
     if (deviceCount == 0) {
